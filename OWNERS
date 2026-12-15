@@ -1,14 +1,14 @@
 reviewers:
+- rosa-services-focaccia
 - sam-nguyen7
-- luis-falcon
 - rafael-azevedo
 - joshbranham
 - dustman9000
 - rosa-trust-engineering-access-tooling
 - rosa-trust-engineering-observability
 approvers:
+- rosa-services-focaccia
 - sam-nguyen7
-- luis-falcon
 - rafael-azevedo
 - joshbranham
 - dustman9000
